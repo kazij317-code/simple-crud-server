@@ -1,0 +1,4 @@
+# (2)st 
+node_modules
+.env
+# (2)en command in cmd: git init and then go to index.js file
